@@ -4,8 +4,9 @@ TCGA and GTEx capstone analysis testing whether target gene expression responds 
 Project Question:
 Does the genes expression respond to loss of TP53 function in human tumours and if so in what direction?
 
-Assigned Gene and Cancer Type:
-
+Assigned Gene and Cancer Type: 
+BAX - gene
+STAD (stomach adenocarcinoma) - cancer
 
 Answer:
 
